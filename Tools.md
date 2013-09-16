@@ -10,9 +10,9 @@ Balsamiq Desktop from [Balsamiq](http://balsamiq.com/)
 
 ## Development environment
 
-[IntelliJ](http://www.jetbrains.com/idea/) -- Full featured and well integrated enviornment.  Makes you happy to come to work.
+[IntelliJ](http://www.jetbrains.com/idea/) -- Full featured and well integrated environment.  Makes you happy to come to work.
 
-[Eclipse](http://www.eclipse.org/) -- The standard for open source enviornmets.  Much of our documentation is based on Eclipse due to it widespread use.
+[Eclipse](http://www.eclipse.org/) -- The standard for open source environmets.  Much of our documentation is based on Eclipse due to it widespread use.
 
 ## UI modeling
 
