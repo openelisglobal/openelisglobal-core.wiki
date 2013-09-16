@@ -18,7 +18,7 @@ Balsamiq Desktop from [Balsamiq](http://balsamiq.com/)
 
 [Balsamiq](http://balsamiq.com/) -- This tools has hit the mark on allowing quick generation of mockups for showing end users and developers how we intend to implement features.
 
-## Workflow tools
+## Workflow
 
 [Pivotal Tracker](https://www.pivotaltracker.com/s/projects/18030) -- We loosly follow agile methodologies and this is the main tool for defining and tracking stories for developers.  All work to be done by developers is in Pivotal Tracker.  The link is accessible to all as read only.  
 
@@ -26,3 +26,12 @@ Balsamiq Desktop from [Balsamiq](http://balsamiq.com/)
 
 [Git](http://git-scm.com/) and [Github](https://github.com/openelisglobal) -- Source and revison control. You are reading this on github
 
+## Database
+
+[pgAdmin](http://www.pgadmin.org/) -- The standard database client for Postgresql
+
+[SQLPower Architect](http://www.sqlpower.ca/page/architect) -- If you need to understand the relationship of tables within OpenELIS this is the tool you are looking for
+
+## Remote access
+
+[MobaXterm](http://mobaxterm.mobatek.net/) -- Well integrated terminal for ssh and sftp
