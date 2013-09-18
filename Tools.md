@@ -35,3 +35,9 @@ Balsamiq Desktop from [Balsamiq](http://balsamiq.com/)
 ## Remote access
 
 [MobaXterm](http://mobaxterm.mobatek.net/) -- Well integrated terminal for ssh and sftp
+
+## Working with git
+
+[sourcetree](http://www.sourcetreeapp.com/) -- Expands on the set of git commands which are available via Eclipse or IntlliJ
+
+[Egit](http://www.eclipse.org/egit/) -- Plugin for Eclipse which will make most of your git day to day tasks much easier
