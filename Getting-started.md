@@ -27,3 +27,72 @@ https://wiki.openmrs.org/display/docs/Git+for+SVN+Users
 https://wiki.openmrs.org/display/docs/Using+Git
 
 https://wiki.openmrs.org/display/docs/Migrating+to+Git#MigratingtoGit-NamingConventions
+
+## OpenElisGlobal (Git) Setup
+
+If you are not familiar with git follow these steps in the [Sandbox](https://github.com/openelisglobal/openelisglobal-sandbox)  Once you are comfortable, repeat these steps with  [production code](https://github.com/openelisglobal/openelisglobal-core) instead of the sandbox repository
+
+1. Get a copy of the code to work with
+    2. Create a Github.com account if you do not have one
+    2. Go to [openelisglobal sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox)
+    2. Fork the repository into your new github account
+    2. Clone the repository that you just created in your Github account onto your desktop.  On your local machine your fork will be known as the 'origin' repository.
+    2. Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
+ 
+This cloned repository is what you develop your new feature in.  Typically you will develop small fixes and features in the "develop" branch.  For more significant features/changes you should create a branch and name it something related to the feature following our [branching model] (http://nvie.com/posts/a-successful-git-branching-model/0
+
+To set the original repository [sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox) or [production] (https://github.com/openelisglobal/openelisglobal-core)  as the "upstream" repository, you issue the command 
+
+    git remote add upstream https://github.com/openelisglobal/openelisglobal-sandbox
+
+ (or use the Eclipse plugin tools "Team > Fetch from upstream".  By default the plug-in will have stored the origin of the repository, in this case the repo that you cloned from in your Github home directory).
+ 
+When you commit, you are commiting to your local cloned copy of the repository
+ 
+When your feature development is complete you push the changes from your local repository to your copy of the repository in your account on Github.com using the command 
+
+    git push origin
+
+(origin should be set to your github.com copy of the repository.  Or, use the Eclipse plugin tools "Team > Push..." (confirm that Push is configured to use your Gtihub.com repo)
+
+Once your changes have been pushed to the repository in your Github.com account, you can then issue a "pull request" to request that the changes be merged into the "upstream"/original repository
+
+## Detailed Eclipse setup (with EGit plugin installed)<A name="eclipse"> 
+
+1. Clone the repository:
+   Use [sandbox example first] (https://github.com/openelisglobal/openelisglobal-sandbox)
+   Save the cloned git directory structure to your workspace
+
+1. In eclipse create a new project
+
+    New > Dynamic Web Project
+
+    Uncheck "Use default location" and browse to the location of the git clone and then down one subdirectory to  "app".  The "app" directory is the root of the Dynamic Web Project.
+
+    Dynamic web module version should be set to 2.5
+
+    Choose a new Project name (for this example we will use "OESandbox") and then click "next"
+
+    The wizard should find the "src" directory and the "Default output folder" "build\classes"
+
+    Click next.  On the Web Module config page, make sure the Context root is set to the name you selected and the Content directory is set to WebContent.  
+
+    Uncheck the "Generate web.xml deployment descriptor".
+
+    Click Finish.
+
+1. Right click on the new project in the Project Explorer (or Project > Properties)
+
+    Make sure that OESandbox/src is entered in the box labeled "Source folders on build path" under the "Source" tab.  If it is not there by default, then click "Add Folder" and add it as an entry.
+
+    At the bottom of the "Source" tab page, verify that "OESandbox/build/classes" is entered as the "Default output folder".
+
+    Click the "Libraries" tab and then click "Add JARs...".  Navigate to "OESandbox > WebContent > WEB-INF > lib" and select all jars in the directory and add them to the project.
+   
+1. These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
+
+
+
+IDE integration
+From openMRS https://wiki.openmrs.org/display/docs/Git+IDE+Integration
+Experimenting with git and github
