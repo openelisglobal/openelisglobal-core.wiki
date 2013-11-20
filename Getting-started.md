@@ -18,6 +18,8 @@ If you find errors or have insights to ease the pain please let us know.
 
 [Official GitHub teaching site] (http://teach.github.com)
 
+[Git made my life a living nightmare, what should I do] (http://justinhileman.info/article/git-pretty/git-pretty.png)
+
 ### OpenMRS Experience
 
 [Video Demo](http://www.youtube.com/watch?v=x5OJvil1HE8)
