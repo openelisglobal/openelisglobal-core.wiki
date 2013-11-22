@@ -2,6 +2,14 @@ This is very much a work in flux and will likely change as we have more experien
 
 If you are unsure how git works or what the git workflow is try it in [Sandbox](https://github.com/openelisglobal/openelisglobal-sandbox), that is why it is there.
 
+## Commiting
+
+**Always** do a file compare before you commit any changes.  No matter how trivial the edit is, you need to take a second look.  If you are working with somebody else ask them to do a code review before you commit
+
+## Commenting
+
+All commits need meaningful comments.  To get a feel for what is meaningful read through existing comments and decide if from reading the comment you can tell what the change was.  If the commit is linked to a Pivotal Tracker story then include a link to the story on the second line
+
 ## Forking
 All work should be done in a fork of the [main openelisglobal github repository](https://github.com/openelisglobal/openelisglobal-core) (or the sandbox).  The purpose of this is to force pull requests from everybody, including those who might be considered core contributors.  We encourage, but do not require, that you do not accept your own pull requests.
 
