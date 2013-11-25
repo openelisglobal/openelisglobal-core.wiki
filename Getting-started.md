@@ -67,8 +67,9 @@ Once your changes have been pushed to the repository in your Github.com account,
    Use [sandbox example first] (https://github.com/openelisglobal/openelisglobal-sandbox)
    Save the cloned git directory structure to your workspace
    a. From your Eclipse work-space directory:
-      > git clone https://github.com/{your github account name}/openelisglobal-sandbox.git             
-1. In eclipse create a new project
+   git clone https://github.com/{your github account name}/openelisglobal-sandbox.git             
+
+2. In eclipse create a new project
 
     New > Dynamic Web Project
 
