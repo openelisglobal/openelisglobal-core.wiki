@@ -93,7 +93,7 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     At the bottom of the "Source" tab page, verify that "OESandbox/build/classes" is entered as the "Default output folder".
 
-    Click the "Libraries" tab and then click "Add JARs...".  Navigate to "OESandbox > WebContent > WEB-INF > lib" and select all jars in the directory and add them to the project.
+    Click the "Libraries" tab.  If there is not a "Web App Libraries" group, or if there is and it is empty of jars, then click "Add JARs...".  Navigate to "OESandbox > WebContent > WEB-INF > lib" and select all jars in the directory and add them to the project.
    
 1. These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
 
