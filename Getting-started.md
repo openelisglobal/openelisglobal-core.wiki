@@ -83,7 +83,7 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     Click next.  On the Web Module config page, make sure the Context root is set to the name you selected and the Content directory is set to WebContent.  
 
-    Uncheck the "Generate web.xml deployment descriptor".
+    **Uncheck **the "Generate web.xml deployment descriptor".
 
     Click Finish.
 
