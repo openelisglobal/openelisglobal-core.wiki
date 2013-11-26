@@ -79,7 +79,7 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     Choose a new Project name (for this example we will use "OESandbox") and then click "next"
 
-    The wizard should find the "src" directory and the "Default output folder" "build\classes"
+    The wizard should find the "src" directory and the default output folder "build\classes"
 
     Click next.  On the Web Module config page, make sure the Context root is set to the name you selected and the Content directory is set to WebContent.  
 
