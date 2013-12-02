@@ -72,21 +72,19 @@ Once your changes have been pushed to the repository in your Github.com account,
 
 2. In eclipse create a new project
 
-    New > Dynamic Web Project
+    a. New > Dynamic Web Project
 
-    Uncheck "Use default location" and browse to the location of the git clone and then down one subdirectory to  "app".  The "app" directory is the root of the Dynamic Web Project.
+    b. Uncheck "Use default location" and browse to the location of the git clone and then down one subdirectory to  "app".  The "app" directory is the root of the Dynamic Web Project.
 
-    Dynamic web module version should be set to 2.5
+    c. Dynamic web module version should be set to 2.5
 
-    Choose a new Project name (for this example we will use "OESandbox") and then click "next"
+    d. Choose a new Project name (for this example we will use "OESandbox") and then click "next". The wizard should find the "src" directory and the default output folder "build\classes"
 
-    The wizard should find the "src" directory and the default output folder "build\classes"
+    e. Click next.  On the Web Module config page, make sure the Context root is set to the name you selected and the Content directory is set to WebContent.  
 
-    Click next.  On the Web Module config page, make sure the Context root is set to the name you selected and the Content directory is set to WebContent.  
+    f. Uncheck the "Generate web.xml deployment descriptor".
 
-    Uncheck the "Generate web.xml deployment descriptor".
-
-    Click Finish.
+    g. Click Finish.
 
 1. Right click on the new project in the Project Explorer (or Project > Properties)
 
