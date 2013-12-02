@@ -37,11 +37,11 @@ https://wiki.openmrs.org/display/docs/Migrating+to+Git#MigratingtoGit-NamingConv
 If you are not familiar with git follow these steps in the [Sandbox](https://github.com/openelisglobal/openelisglobal-sandbox)  Once you are comfortable, repeat these steps with  [production code](https://github.com/openelisglobal/openelisglobal-core) instead of the sandbox repository
 
 1. Get a copy of the code to work with
-    2. Create a Github.com account if you do not have one
-    2. Go to [openelisglobal sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox)
-    2. Fork the repository into your new github account
-    2. Clone the repository that you just created in your Github account onto your desktop.  On your local machine your fork will be known as the 'origin' repository.
-    2. Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
+    * Create a Github.com account if you do not have one
+    * Go to [openelisglobal sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox)
+    * Fork the repository into your new github account
+    * Clone the repository that you just created in your Github account onto your desktop.  On your local machine your fork will be known as the 'origin' repository.
+    * Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
  
 This cloned repository is what you develop your new feature in.  Typically you will develop small fixes and features in the "develop" branch.  For more significant features/changes you should create a branch and name it something related to the feature following our [branching model] (http://nvie.com/posts/a-successful-git-branching-model/0
 
@@ -66,8 +66,9 @@ Once your changes have been pushed to the repository in your Github.com account,
 1. Clone the repository:
    Use [sandbox example first] (https://github.com/openelisglobal/openelisglobal-sandbox)
    Save the cloned git directory structure to your workspace
-   a. From your Eclipse work-space directory:
-   git clone https://github.com/your-github-account-name/openelisglobal-sandbox.git             
+   a. From your Eclipse work-space directory
+   
+   ` git clone https://github.com/your-github-account-name/openelisglobal-sandbox.git `
 
 2. In eclipse create a new project
 
