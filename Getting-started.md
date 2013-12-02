@@ -37,12 +37,17 @@ https://wiki.openmrs.org/display/docs/Migrating+to+Git#MigratingtoGit-NamingConv
 If you are not familiar with git follow these steps in the [Sandbox](https://github.com/openelisglobal/openelisglobal-sandbox)  Once you are comfortable, repeat these steps with  [production code](https://github.com/openelisglobal/openelisglobal-core) instead of the sandbox repository
 
 1. Get a copy of the code to work with
-    a. Create a Github.com account if you do not have one
-    b. Go to [openelisglobal sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox)
-    c. Fork the repository into your new github account
-    d. Clone the repository that you just created in your Github account onto your desktop.  On your local machine your fork will be known as the 'origin' repository.
-    e. Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
- 
+
+     a. Create a Github.com account if you do not have one
+
+     b. Go to [openelisglobal sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox)
+
+     c. Fork the repository into your new github account
+
+     d. Clone the repository that you just created in your Github account onto your desktop.  On your local machine your -fork will be known as the 'origin' repository.
+
+     e. Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
+
 This cloned repository is what you develop your new feature in.  Typically you will develop small fixes and features in the "develop" branch.  For more significant features/changes you should create a branch and name it something related to the feature following our [branching model] (http://nvie.com/posts/a-successful-git-branching-model/0
 
 To set the original repository [sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox) or [production] (https://github.com/openelisglobal/openelisglobal-core)  as the "upstream" repository, you issue the command 
