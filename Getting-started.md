@@ -98,6 +98,14 @@ Once your changes have been pushed to the repository in your Github.com account,
     b. At the bottom of the "Source" tab page, verify that "OESandbox/build/classes" is entered as the "Default output folder".
 
     c. Click the "Libraries" tab.  If there is not a "Web App Libraries" group, or if there is and it is empty of jars, then click "Add JARs...".  Navigate to "OESandbox > WebContent > WEB-INF > lib" and select all jars in the directory and add them to the project.
+
+4. Switch to the development branch for adding features and fixing bugs
+  
+    a. Right click on the OESandbox project and select Team > Switch To > Other...  A dialog box will appear titled "Branches".  Open the "Remote Tracking" folder and choose "origin/develop" then click the "Checkout" button.  Another dialog box will appear asking for you to choose how you would like to checkout the remote-tracking branch.  Choose "Checkout as New Local Branch".
+
+5. Create a project for liquibase and future database upgrades
+
+     a. 
    
 Note: These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
 
