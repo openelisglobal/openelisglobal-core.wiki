@@ -121,7 +121,7 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     a. Open the OESandbox application and navigate to OESanbox > WebContent > META_INF.  Right click on META_INF and select New > File.  Name the new file "context.xml" and paste the following into the content of the file and save it:
 
-
+<p>
     <Context path="openElisGlobal"> <br>
           <Resource auth="Container"<br>
                             driverClassName="org.postgresql.Driver"<br>
@@ -134,7 +134,7 @@ Once your changes have been pushed to the repository in your Github.com account,
                            url="jdbc:postgresql://localhost:5432/htlnsp"<br>
                            username="clinlims"/> <br>
     </Context> <br>
-
+</p>
 
 Note: These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
 
