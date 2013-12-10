@@ -121,7 +121,7 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     a. Open the OESandbox application and navigate to OESanbox > WebContent > META_INF.  Right click on META_INF and select New > File.  Name the new file "context.xml" and paste the following into the content of the file and save it:
 
-    `    <Context path="openElisGlobal">
+    `<Context path="openElisGlobal">
 
             <Resource auth="Container"
 
