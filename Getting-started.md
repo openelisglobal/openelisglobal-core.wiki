@@ -120,7 +120,6 @@ Once your changes have been pushed to the repository in your Github.com account,
 6. Return to the Dynamic Web Project (OESandbox in this case) and edit the context.xml file
 
     a. Open the OESandbox application and navigate to OESanbox > WebContent > META_INF.  Right click on META_INF and select New > File.  Name the new file "context.xml" and paste the following into the content of the file and save it:
-
 <Context path="openElisGlobal">
 <Resource auth="Container"
 driverClassName="org.postgresql.Driver"
