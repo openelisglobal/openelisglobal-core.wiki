@@ -79,7 +79,7 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     a. New > Dynamic Web Project
 
-    b. Uncheck "Use default location" and browse to the location of the git clone and then down one subdirectory to  "app".  The "app" directory is the root of the Dynamic Web Project.
+    b. Uncheck "Use default location" and browse to the location of the git clone and then down one sub-directory to  "app".  The "app" directory is the root of the Dynamic Web Project.
 
     c. Dynamic web module version should be set to 2.5
 
@@ -91,7 +91,7 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     g. Click Finish.
 
-3. Right click on the new project in the Project Explorer (or Project > Properties)
+3. Right click on the new project in the Project Explorer (or Project > Properties) and click "Java Build Path" in the Properties dialog and configure the build path
 
     a. Make sure that OESandbox/src is entered in the box labeled "Source folders on build path" under the "Source" tab.  If it is not there by default, then click "Add Folder" and add it as an entry.
 
@@ -105,7 +105,35 @@ Once your changes have been pushed to the repository in your Github.com account,
 
 5. Create a project for liquibase and future database upgrades
 
-     a. 
+    a. Right click on the new project in the Project Explorer (or Project > Properties) and click "New Project...".  Find the "General" folder. Open it and select "Project".
+
+    b. Name the project "openElisGlobal-liquibase".
+
+    c. Uncheck "Use default location" and browse to the location of the git clone and then down one subdirectory to  "liquibase".  The "liquibase" directory is the root of the New Project.
+
+    d. Click "Next" (there are no referenced projects) and then click "Finish".
+
+    e. Follow the instructions to update your local database with liquibase located here:
+
+    https://code.google.com/p/openelisglobal/source/browse/wiki/Liquibase.wiki?spec=svn118&r=118
+
+6. Return to the Dynamic Web Project (OESandbox in this case) and edit the context.xml file
+
+    a. Open the OESandbox application and navigate to OESanbox > WebContent > META_INF.  Right click on META_INF and select New > File.  Name the new file "context.xml" and paste the following into the content of the file and save it:
+
+    `    <Context path="openElisGlobal">
+            <Resource auth="Container"
+                           driverClassName="org.postgresql.Driver"
+                           maxActive="20"
+                           maxIdle="10"
+                           maxWait="-1"
+                           name="jdbc/LimsDS"
+                           password="clinlims"
+                           type="javax.sql.DataSource"
+                           url="jdbc:postgresql://localhost:5432/htlnsp"
+                           username="clinlims"/>
+    </Context>`
+
    
 Note: These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
 
