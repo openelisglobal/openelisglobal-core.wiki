@@ -124,14 +124,14 @@ Once your changes have been pushed to the repository in your Github.com account,
 Note: These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
 
     <Context path="openElisGlobal">
-    <Resource auth="Container" 
-    driverClassName="org.postgresql.Driver" 
-    maxActive="20" maxIdle="10" maxWait="-1" 
-    name="jdbc/LimsDS" 
-    password="clinlims" 
-    type="javax.sql.DataSource" 
-    url="jdbc:postgresql://localhost:5432/htlnsp" 
-    username="clinlims"/>
+        <Resource auth="Container" 
+            driverClassName="org.postgresql.Driver" 
+            maxActive="20" maxIdle="10" maxWait="-1" 
+            name="jdbc/LimsDS" 
+            password="clinlims" 
+            type="javax.sql.DataSource" 
+            url="jdbc:postgresql://localhost:5432/htlnsp" 
+            username="clinlims"/>
     </Context>
 
 IDE integration
