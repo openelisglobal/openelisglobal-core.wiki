@@ -134,6 +134,8 @@ Note: These directions assume that you have a tomcat server already configured w
             username="clinlims"/>
     </Context>
 
+Note: These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
+
 IDE integration
 From openMRS https://wiki.openmrs.org/display/docs/Git+IDE+Integration
 Experimenting with git and github
