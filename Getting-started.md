@@ -34,13 +34,13 @@ https://wiki.openmrs.org/display/docs/Migrating+to+Git#MigratingtoGit-NamingConv
 
 ## OpenElisGlobal (Git) Setup
 
-If you are not familiar with git follow these steps in the [Sandbox](https://github.com/openelisglobal/openelisglobal-sandbox)  Once you are comfortable, repeat these steps with  [production code](https://github.com/openelisglobal/openelisglobal-core) instead of the sandbox repository
+If you are not familiar with git follow these steps in the [Sandbox](https://github.com/openelisglobal/openelisglobal-sandbox) The following are for the sandbox, once you are comfortable, repeat these steps with  [production code](https://github.com/openelisglobal/openelisglobal-core) instead of the sandbox repository.  
 
 1. Get a copy of the code to work with
 
      a. Create a Github.com account if you do not have one
 
-     b. Go to [openelisglobal core] (https://github.com/openelisglobal/openelisglobal-core)
+     b. Go to [openelisglobal sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox)
 
      c. Fork the repository into your new github account
 
