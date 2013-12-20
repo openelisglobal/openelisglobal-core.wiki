@@ -40,7 +40,7 @@ If you are not familiar with git follow these steps in the [Sandbox](https://git
 
      a. Create a Github.com account if you do not have one
 
-     b. Go to [openelisglobal sandbox] (https://github.com/openelisglobal/openelisglobal-sandbox)
+     b. Go to [openelisglobal core] (https://github.com/openelisglobal/openelisglobal-core)
 
      c. Fork the repository into your new github account
 
