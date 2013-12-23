@@ -4,7 +4,7 @@ There are several vendors which have allowed us to use their tools free of charg
 
 Pivotal Tracker from [Pivotal Labs](http://pivotallabs.com/)
 
-IntelliJ from [Jet Brains](http://www.jetbrains.com/company/)
+ <a href="http://www.jetbrains.com/idea/" style="position: relative;display:block; width:88px; height:31px; border:0; margin:0;padding:0;text-decoration:none;text-indent:0;"><img src="http://www.jetbrains.com/idea/opensource/img/all/banners/idea88x31_blue.gif" alt="The best Java IDE" border="0"/></a> from [Jet Brains](http://www.jetbrains.com/company/)
 
 Balsamiq Desktop from [Balsamiq](http://balsamiq.com/)
 
