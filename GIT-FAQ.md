@@ -1,6 +1,4 @@
-The actual git FAQ is [here] (https://git.wiki.kernel.org/index.php/GitFaq)
-
-This FAQ is for issues that openElis developers have come across.  The advantage of this FAQ is that it is smaller and tailored for our workflow.
+This FAQ is for issues that openElis developers have come across. The actual git FAQ is [here] (https://git.wiki.kernel.org/index.php/GitFaq) The advantage of this FAQ is that it is smaller and tailored for our workflow.
 If you have an ah-ha moment or have helped several others with the same issue then this is the place for it
 
 * [What is the difference between git clone and git checkout?] (#clone)
