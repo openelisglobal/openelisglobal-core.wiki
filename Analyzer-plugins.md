@@ -18,6 +18,10 @@ If you want to modify an existing analyzer written by a different organization p
 
 If you no longer are using a particular analyzer and do not care if the work is modified please note that in the contact file.
 
+## Working with git
+
+The plugins are in a separate repository from the core but the IDE is only tracking the core repository.  When you do a commit from within the IDE you are only committing what is in openelisglobal-core, not anything from openelisglobal-plugin.  To maintain that repository you will need to either work from the command line or use a tool such as [SourceTree](http://www.sourcetreeapp.com/).
+
 ## Setting up for IntelliJ
 
 The overarching unit of work in IntelliJ is a project.  Each project is made up of one or more modules and each module is made up of one or more artifacts.
@@ -57,7 +61,3 @@ Steps:
 1. Select the analyzer module
 
 The next time you do a complete build the analyzer jar file should be in the ...\openelisglobal-core\app\out\artifacts\app_war_exploded\plugin directory and it should be loaded into the application
-
-## Working with git
-
-The plugins are in a separate repository from the core but the IDE is only tracking the core repository.  When you do a commit from within the IDE you are only committing what is in openelisglobal-core, not anything from openelisglobal-plugin.  To maintain that repository you will need to either work from the command line or use a tool such as [SourceTree](http://www.sourcetreeapp.com/).
