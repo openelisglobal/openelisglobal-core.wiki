@@ -32,5 +32,28 @@ Steps:
 1. Click on the green plus button
 1. Click new module
 1. On the New module dialog box select Java as the module type
-1. On the second widget down select the content root.  As an example for the Weber analyzer select
- 
+1. On the second widget down select the content root.  As an example for the Weber analyzer select ...\openelisglobal-plugins\analyzers\weberAnalyzer
+1. This should automatically create the correct name
+1. Uncheck "create source root" at the bottom of the dialog
+1. Click on next and then finish.
+1. You now have the module set up.
+1. On the left hand side now click on artifacts
+1. Click on the green plus button
+1. Click on add jar -> with modules and dependencies
+1. On the module dropdown select the new module name
+1. Leave everything else as is and click ok
+1. The output layout will include a huge number of jar files and app compile and the analyzer compile listing.
+1. Delete everything accept the analyzer compile listing
+1. Set the output to the output of the app module, it should be something like ...\openelisglobal-core\app\out\artifacts\app_war_exploded\plugin
+1. Make sure the build on make checkbox is selected
+1. Change to the app artifact
+1. Select the Output layout tab
+1. Select the green plus button
+1. Select the artifact icon
+1. Select the analyzer jar file
+1. Highlight the jar file in the list
+1. Select the green plus button
+1. Select module output
+1. Select the analyzer module
+
+The next time you do a complete build the analyzer jar file should be in the ...\openelisglobal-core\app\out\artifacts\app_war_exploded\plugin directory and it should be loaded into the application
