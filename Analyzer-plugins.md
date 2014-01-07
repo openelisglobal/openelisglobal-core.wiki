@@ -57,3 +57,7 @@ Steps:
 1. Select the analyzer module
 
 The next time you do a complete build the analyzer jar file should be in the ...\openelisglobal-core\app\out\artifacts\app_war_exploded\plugin directory and it should be loaded into the application
+
+## Working with git
+
+The plugins are in a separate repository from the core but the IDE is only tracking the core repository.  When you do a commit from within the IDE you are only committing what is in openelisglobal-core, not anything from openelisglobal-plugin.  To maintain that repository you will need to either work from the command line or use a tool such as [SourceTree](http://www.sourcetreeapp.com/).
