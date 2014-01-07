@@ -17,3 +17,20 @@ Plugins can be developed completely independently of OpenELIS or they can be che
 If you want to modify an existing analyzer written by a different organization please contact the creator of the analyzer and work with them to make sure that your changes do not break their imports.  You should also include the core group with confirmation that you have the right to modify the work from a different organization or else we will not allow the change to be made in repository.  An alternative is to make a copy of the other persons work.  Note that you should honor the copyright notice and name yourself as a contributor, not as the creator.
 
 If you no longer are using a particular analyzer and do not care if the work is modified please note that in the contact file.
+
+## Setting up for IntelliJ
+
+The overarching unit of work in IntelliJ is a project.  Each project is made up of one or more modules and each module is made up of one or more artifacts.
+
+We are assuming that openelis-global is already a project in IntelliJ and just the analyzer part needs to be set up.
+
+Steps:
+
+1. If you have not done so already clone the repository with the analyzer you want to work on.
+1. From the project view open Module Settings (F4)
+1. On the left hand side click on modules
+1. Click on the green plus button
+1. Click new module
+1. On the New module dialog box select Java as the module type
+1. On the second widget down select the content root.  As an example for the Weber analyzer select
+ 
