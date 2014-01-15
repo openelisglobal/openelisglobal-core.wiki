@@ -136,6 +136,9 @@ Note: You will need to edit the "url" attribute to match your database.  In this
 
 Note: These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
 
+git://github.com/openelisglobal/openelisglobal-core.git
+
+
 IDE integration
 From openMRS https://wiki.openmrs.org/display/docs/Git+IDE+Integration
 Experimenting with git and github
