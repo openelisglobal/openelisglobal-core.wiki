@@ -22,6 +22,16 @@ If you no longer are using a particular analyzer and do not care if the work is 
 
 The plugins are in a separate repository from the core but the IDE is only tracking the core repository.  When you do a commit from within the IDE you are only committing what is in openelisglobal-core, not anything from openelisglobal-plugin.  To maintain that repository you will need to either work from the command line or use a tool such as [SourceTree](http://www.sourcetreeapp.com/).
 
+## Setting up for Eclipse
+
+Steps
+1. Create a new Java project.  Accept all of the defaults.  The name of the project should match the name of the analyzer.
+1. Open up the properties for the project
+1. Select the Java build path (left hand side of the dialog)
+1. Select projects tab and add (right hand side of the dialog) openElisGlobal
+1. Click ok
+
+
 ## Setting up for IntelliJ
 
 The overarching unit of work in IntelliJ is a project.  Each project is made up of one or more modules and each module is made up of one or more artifacts.
