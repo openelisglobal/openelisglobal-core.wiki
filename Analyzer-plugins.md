@@ -24,13 +24,22 @@ The plugins are in a separate repository from the core but the IDE is only track
 
 ## Setting up for Eclipse
 
-Steps
+Creation Steps
 
 1. Create a new Java project.  Accept all of the defaults.  The name of the project should match the name of the analyzer.
 1. Open up the properties for the project
 1. Select the Java build path (left hand side of the dialog)
 1. Select projects tab and add (right hand side of the dialog) openElisGlobal
 1. Click ok
+
+Jar'ing Steps
+
+1. Select project
+1. Right click and select export
+1. Select type java->jar
+1. Select next
+1. Select the project as the resources to export
+1. Select the destination as tomcatRoot/webapps/openElisGlobal/plugin/<AnalyzerName>.jar
 
 
 ## Setting up for IntelliJ
@@ -72,3 +81,26 @@ Steps:
 1. Select the analyzer module
 
 The next time you do a complete build the analyzer jar file should be in the ...\openelisglobal-core\app\out\artifacts\app_war_exploded\plugin directory and it should be loaded into the application
+
+Creating the plugin
+
+Under src create a xml file.  Name it something meaningful
+
+Contents
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <openElisGlobalPlugin>
+    <version>1.0</version>
+    <analyzerImporter>
+    <extention_point path="us.mn.state.health.lims.plugin.AnalyzerImporterPlugin" >
+    	<extention path="<fully qualified path i.e. oe.plugin.analyzer.WeberAnalyzer>" />	
+    	<description value="<description of Analyzer" />
+    </extention_point>
+    </analyzerImporter>
+    <menu>
+        <extention_point path="us.mn.state.health.lims.plugin.MenuPlugin" >
+    	<extention path="<fully qualified path i.e. oe.plugin.analyzer.WeberMenu>" />	
+    	<description value="Menu for Weber Analyzer" />
+    </extention_point>
+    </menu>
+    </openElisGlobalPlugin>
