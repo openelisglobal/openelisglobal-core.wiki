@@ -25,6 +25,7 @@ The plugins are in a separate repository from the core but the IDE is only track
 ## Setting up for Eclipse
 
 Steps
+
 1. Create a new Java project.  Accept all of the defaults.  The name of the project should match the name of the analyzer.
 1. Open up the properties for the project
 1. Select the Java build path (left hand side of the dialog)
