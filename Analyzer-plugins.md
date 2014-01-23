@@ -82,8 +82,9 @@ Steps:
 
 The next time you do a complete build the analyzer jar file should be in the ...\openelisglobal-core\app\out\artifacts\app_war_exploded\plugin directory and it should be loaded into the application
 
-Creating the plugin
+# Creating the plugin
 
+## configuration file
 Under src create a xml file.  Name it something meaningful
 
 Contents
@@ -104,3 +105,33 @@ Contents
     </extention_point>
     </menu>
     </openElisGlobalPlugin>
+
+## Analyzer import file
+
+This should be in the source in the package indicated in analyzerImporter section in xml file
+
+    public class <Name>Analyzer implements AnalyzerImporterPlugin {
+
+        public boolean connect(){
+            List<PluginAnalyzerService.TestMapping> nameMappinng = new ArrayList<PluginAnalyzerService.TestMapping>();
+    		//Mappings between the name in the analyzer results file and the test name as known to OpenElis
+            nameMappinng.add(new PluginAnalyzerService.TestMapping("CD4_PER", "CD4 Compte en %"));
+            nameMappinng.add(new PluginAnalyzerService.TestMapping("CD3_PER", "CD4 Compte Absolu"));
+    		//The name of the analyzer as it will appear in the database, the description of the analyzer and the name mappings
+            getInstance().addAnalyzerDatabaseParts("WeberAnalyzer", "Plugin for weber analyzer",nameMappinng);
+            getInstance().registerAnalyzer(this);
+            return true;
+        }
+    
+        @Override
+        public boolean isTargetAnalyzer(List<String> lines) {
+    		//This will depend on finding a unique identifier in the analyzer results file which will be found in that file and for no other analyzer
+            return lines.get(1) != null && lines.get(1).contains("MugelSET");
+        }
+    
+        @Override
+        public AnalyzerLineInserter getAnalyzerLineInserter() {
+    		//The object which will actually interpret the contents of the results file. 
+            return new WeberAnalyzerImplementation();
+        }
+    }
