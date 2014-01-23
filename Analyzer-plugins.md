@@ -85,6 +85,8 @@ The next time you do a complete build the analyzer jar file should be in the ...
 # Creating the plugin
 
 ## configuration file
+
+This file configures the plugin parts to be added to OpenElis
 Under src create a xml file.  Name it something meaningful
 
 Contents
@@ -108,6 +110,7 @@ Contents
 
 ## Analyzer import file
 
+This file adds the needed elements to the database and registers itself to create the runtime objects needed
 This should be in the source in the package indicated in analyzerImporter section in xml file
 
     public class <Name>Analyzer implements AnalyzerImporterPlugin {
@@ -134,4 +137,35 @@ This should be in the source in the package indicated in analyzerImporter sectio
     		//The object which will actually interpret the contents of the results file. 
             return new WeberAnalyzerImplementation();
         }
+    }
+
+## Menu import file
+
+This file adds the elements needed to add the analyzer to the menu and provide for localization of the name.
+This should be in the source in the package indicated in menu section in xml file
+
+    public class <Name>Menu extends MenuPlugin {
+    
+    	@Override
+    	protected void insertMenu() {
+            PluginMenuService service = PluginMenuService.getInstance();
+            Menu menu = new Menu();
+		
+    		menu.setParent(PluginMenuService.getInstance().getKnownMenu(KnownMenu.ANALYZER, "menu_results"));
+    		//The order this analyzer will show on the menu relative to other analyzers
+    		menu.setPresentationOrder(5);
+    		//The id needs to be unique in the system
+    		menu.setElementId("weber_analyzer_plugin");
+    		//This will always be "/AnalyzerResults.do?type=<The name of the analyzer in the database as specified in then Analyzer class call to addAnalyzerDatabaseParts(....) 
+    		menu.setActionURL("/AnalyzerResults.do?type=WeberAnalyzer");
+    		//The key used for the name of the analyzer on the menu.  Should not already exist in MessageResource.properties.
+     		menu.setDisplayKey("banner.menu.results.weber");
+    		menu.setOpenInNewWindow(false);
+    
+            service.addMenu(menu);
+    		//Analyzer name in English
+            service.insertLanguageKeyValue("banner.menu.results.weber","Weber 4000", ConfigurationProperties.LOCALE.ENGLISH.getRepresentation());
+    		//Analyzer name in French
+            service.insertLanguageKeyValue("banner.menu.results.weber","La Weber 4000", ConfigurationProperties.LOCALE.FRENCH.getRepresentation());
+    	}
     }
