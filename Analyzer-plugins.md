@@ -169,3 +169,7 @@ This should be in the source in the package indicated in menu section in xml fil
             service.insertLanguageKeyValue("banner.menu.results.weber","La Weber 4000", ConfigurationProperties.LOCALE.FRENCH.getRepresentation());
     	}
     }
+
+## Analyzer interpreter
+
+This file does the heavy lift
