@@ -172,4 +172,4 @@ This should be in the source in the package indicated in menu section in xml fil
 
 ## Analyzer interpreter
 
-This file does the heavy lift
+This file does the heavy lifting of parsing the results file and adding the tests to the database.  However because of the variety of the results files there is more variation than can be handled here.  There are some interpreters which were added before we changed to a plugin model and they can be seen in the us.mn.state.health.lims.analyzerimport.analyzerreaders package to get a sense of how they will work. 
