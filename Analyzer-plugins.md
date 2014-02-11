@@ -95,17 +95,23 @@ Contents
     <openElisGlobalPlugin>
     <version>1.0</version>
     <analyzerImporter>
-    <extention_point path="us.mn.state.health.lims.plugin.AnalyzerImporterPlugin" >
-    	<extention path="<fully qualified path i.e. oe.plugin.analyzer.WeberAnalyzer>" />	
+    <extension_point path="us.mn.state.health.lims.plugin.AnalyzerImporterPlugin" >
+    	<extension path="<fully qualified path i.e. oe.plugin.analyzer.WeberAnalyzer>" />	
     	<description value="<description of Analyzer" />
     </extention_point>
     </analyzerImporter>
     <menu>
-        <extention_point path="us.mn.state.health.lims.plugin.MenuPlugin" >
-    	<extention path="<fully qualified path i.e. oe.plugin.analyzer.WeberMenu>" />	
+        <extension_point path="us.mn.state.health.lims.plugin.MenuPlugin" >
+    	<extension path="<fully qualified path i.e. oe.plugin.analyzer.WeberMenu>" />	
     	<description value="Menu for Weber Analyzer" />
     </extention_point>
     </menu>
+    <permission>
+        <extension_point path="us.mn.state.health.lims.plugin.PermissionPlugin" >
+            <extension path="<fully qualified path i.e. oe.plugin.analyzer.WeberPermission>" />
+            <description value="Weber Analyzer permission" />
+        </extension_point>
+    </permission>
     </openElisGlobalPlugin>
 
 ## Analyzer import file
@@ -170,6 +176,18 @@ This should be in the source in the package indicated in menu section in xml fil
     	}
     }
 
+##Permission File
+    public class <class name> extends PermissionPlugin{
+        @Override
+        protected boolean insertPermission(){
+            PluginPermissionService service = new PluginPermissionService();
+            //The name of the action followed by the action type followed by the description of the module
+            SystemModule module = service.getOrCreateSystemModule( "AnalyzerResults", "WeberAnalyzer", "Results->Analyzer->WeberAnalyzer" );
+            //The name of role.  If it does not exist it will be created.  Note: the hierarchical permissions such as at RetroCI are currently not supported 
+            Role role = service.getSystemRole( "Results entry" );
+            return service.bindRoleToModule( role, module );
+        }
+    }
 ## Analyzer interpreter
 
 This file does the heavy lifting of parsing the results file and adding the tests to the database.  However because of the variety of the results files there is more variation than can be handled here.  There are some interpreters which were added before we changed to a plugin model and they can be seen in the us.mn.state.health.lims.analyzerimport.analyzerreaders package to get a sense of how they will work. 
