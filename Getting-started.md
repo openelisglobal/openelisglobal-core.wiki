@@ -115,8 +115,8 @@ Once your changes have been pushed to the repository in your Github.com account,
 
     e. Follow the instructions to update your local database with liquibase located here:
 
-    https://code.google.com/p/openelisglobal/source/browse/wiki/Liquibase.wiki?spec=svn118&r=118
-
+     [How to upade with liquibase](https://code.google.com/p/openelisglobal/wiki/Liquibase)
+    
 6. Return to the Dynamic Web Project (OESandbox in this case) and edit the context.xml file
 
     a. Open the OESandbox application and navigate to OESanbox > WebContent > META_INF.  Right click on META_INF and select New > File.  Name the new file "context.xml" and paste the following into the content of the file and save it: 
