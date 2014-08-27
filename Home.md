@@ -1,6 +1,6 @@
 # Welcome to the openelisglobal-core wiki!
 
-The next stop on your tour should be check the next tab **Pages** (look to your right)  For now that will give you the best guidelines to get going
+The next stop on your tour should be check **Pages** (look to your right)  That will give you the best guidelines to get going
 
 There are two other places worth visiting:
 
