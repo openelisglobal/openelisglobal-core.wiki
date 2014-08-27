@@ -8,6 +8,8 @@ Pivotal Tracker from [Pivotal Labs](http://pivotallabs.com/)
 
 Balsamiq Desktop from [Balsamiq](http://balsamiq.com/)
 
+Polarion Requirements from [Polarion](http://www.polarion.com/products/requirements/index.php)
+
 ## Development environment
 
 [IntelliJ](http://www.jetbrains.com/idea/) -- Full featured and well integrated environment.  Makes you happy to come to work.
@@ -20,11 +22,13 @@ Balsamiq Desktop from [Balsamiq](http://balsamiq.com/)
 
 ## Workflow
 
-[Pivotal Tracker](https://www.pivotaltracker.com/s/projects/18030) -- We loosly follow agile methodologies and this is the main tool for defining and tracking stories for developers.  All work to be done by developers is in Pivotal Tracker.  The link is accessible to all as read only.  
+[Pivotal Tracker](https://www.pivotaltracker.com/s/projects/18030) -- We loosely follow agile methodologies and this is the main tool for defining and tracking stories for developers.  All work to be done by developers is in Pivotal Tracker.  The link is accessible to all as read only.  
+
+[Polarion](http://www.polarion.com/products/requirements/index.php) -- OpenELIS has stakeholders throughout the world and one of our pain points when adding new features is to get the requirements correct when in person meetings are not reasonable.  Polarion has solved that problem for us. 
 
 [Redmine](http://www.redmine.org/) -- Bugs and feature requests are submitted through Redmine and then if developer work is needed they are forwarded to Pivotal Tracker
 
-[Git](http://git-scm.com/) and [Github](https://github.com/openelisglobal) -- Source and revison control. You are reading this on github
+[Git](http://git-scm.com/) and [Github](https://github.com/openelisglobal) -- Source and revision control. You are reading this on github
 
 ## Database
 
