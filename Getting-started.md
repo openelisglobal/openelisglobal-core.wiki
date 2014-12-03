@@ -20,17 +20,6 @@ If you find errors or have insights to ease the pain please let us know.
 
 [Git made my life a living nightmare, what should I do] (http://justinhileman.info/article/git-pretty/git-pretty.png)
 
-### OpenMRS Experience
-
-[Video Demo](http://www.youtube.com/watch?v=x5OJvil1HE8)
-
-https://wiki.openmrs.org/display/docs/Migrating+to+Git
-
-https://wiki.openmrs.org/display/docs/Git+for+SVN+Users
-
-https://wiki.openmrs.org/display/docs/Using+Git
-
-https://wiki.openmrs.org/display/docs/Migrating+to+Git#MigratingtoGit-NamingConventions
 
 ## OpenElisGlobal (Git) Setup
 
@@ -45,8 +34,6 @@ If you are not familiar with git follow these steps in the [Sandbox](https://git
      c. Fork the repository into your new github account
 
      d. Clone the repository that you just created in your Github account onto your desktop.  On your local machine your -fork will be known as the 'origin' repository.
-
-     e. Setup your NetBeans workspace [see detailed explanation below](#netbeans) **OR** Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
 
 
 This cloned repository is what you develop your new feature in.  Typically you will develop small fixes and features in the "develop" branch.  For more significant features or changes you should create a branch and name it something related to the feature following our [branching model] (http://nvie.com/posts/a-successful-git-branching-model/)
@@ -67,25 +54,27 @@ When your feature development is complete you push the changes from your local r
 
 Once your changes have been pushed to the repository in your Github.com account, you can then issue a "pull request" to request that the changes be merged into the "upstream"/original repository
 
-## Detailed NetBeans setup<A name="netbeans">
+## Setting up the database
 
-### Before you start
+## Setting up your IDE
+Which IDE you use is entirely up to you.  Among current developers we use IntelliJ, Eclipse and NetBeans.  The easiest way to start a never ending argument to claim which is the best.  Both Eclipse and NetBeans are free and of the two NetBeans is easier to set up so that is the one we recommend, however being able to work with the tool that you are most comfortable with outweighs our opinions.  We have instructions for setting up both NetBeans workspace ([see below](#netbeans)) and settingup Eclipse workspace ([see below] (#eclipse))
 
-**Installing Tomcat for NetBeans**
+## Setting up Tomcat
 
 OpenElis currently uses tomcat 6.x and while new versions may work as well (or better) there may be some incompatibilities.  Feel free to try newer versions but you are on your own.
 
 If you using Windows, Tomcat should not be installed as a service, NetBeans looks for a startup bat file which the service does not have.  
 Tomcat 6 can be downloaded from [here](https://tomcat.apache.org/download-60.cgi)
 
-It can be unzipped wherever on the file system you wish to have it run.
+Unzip it wherever on the file system you wish to have it run.
 
-The only changes needed are:
-* Add the correct postgres driver to the library.  Copy OpenElisDev\openelisglobal-core\installerTemplate\linux\bin\postgresql-jdbc3-8.2.jar
-To
-Tomcat6\lib\
-* Get the OpenElis code see https://github.com/openelisglobal/openelisglobal-core/wiki/Getting-started#openelisglobal-git-setup
-* Initialize DB -- TBD
+The only change needed is:
+* Add the correct postgres driver to the library.  
+    Copy OpenElisDev\openelisglobal-core\installerTemplate\linux\bin\postgresql-jdbc3-8.2.jar
+    To
+    Tomcat6\lib\
+
+## NetBeans setup<A name="netbeans">
 
 **Installing**
 
