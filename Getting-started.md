@@ -46,7 +46,7 @@ If you are not familiar with git follow these steps in the [Sandbox](https://git
 
      d. Clone the repository that you just created in your Github account onto your desktop.  On your local machine your -fork will be known as the 'origin' repository.
 
-     e. Setup your NetBeans workspace [see detailed explanation below](#netbeans) ## OR Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
+     e. Setup your NetBeans workspace [see detailed explanation below](#netbeans) **OR** Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
 
 
 This cloned repository is what you develop your new feature in.  Typically you will develop small fixes and features in the "develop" branch.  For more significant features or changes you should create a branch and name it something related to the feature following our [branching model] (http://nvie.com/posts/a-successful-git-branching-model/)
@@ -69,20 +69,29 @@ Once your changes have been pushed to the repository in your Github.com account,
 
 ## Detailed NetBeans setup<A name="netbeans">
 
-Using NetBeans for developing OE
-Before you start
+### Before you start
+
+**Installing Tomcat for NetBeans**
+
 OpenElis currently uses tomcat 6.x and while new versions may work as well (or better) there may be some incompatibilities.  Feel free to try newer versions but you are on your own.
-If you using Windows Tomcat should not be installed as a service, NetBeans looks for the startup bat file which the service does not have.  Tomcat 6 can be downloaded from https://tomcat.apache.org/download-60.cgi
+
+If you using Windows, Tomcat should not be installed as a service, NetBeans looks for a startup bat file which the service does not have.  
+Tomcat 6 can be downloaded from [here](https://tomcat.apache.org/download-60.cgi)
+
 It can be unzipped wherever on the file system you wish to have it run.
+
 The only changes needed are:
-1.	to add the correct postgres driver to the library.  Copy OpenElisDev\openelisglobal-core\installerTemplate\linux\bin\postgresql-jdbc3-8.2.jar
+* Add the correct postgres driver to the library.  Copy OpenElisDev\openelisglobal-core\installerTemplate\linux\bin\postgresql-jdbc3-8.2.jar
 To
 Tomcat6\lib\
-2.	To get the OpenElis code see https://github.com/openelisglobal/openelisglobal-core/wiki/Getting-started#openelisglobal-git-setup
-3.	Initialize DB -- TBD
-Installing
-Download Netbeans from https://netbeans.org/downloads/
-Select “Java EE” for the download
+* Get the OpenElis code see https://github.com/openelisglobal/openelisglobal-core/wiki/Getting-started#openelisglobal-git-setup
+* Initialize DB -- TBD
+
+**Installing**
+
+* Download Netbeans from [here](https://netbeans.org/downloads/)
+* Select “Java EE” for the download
+
 When running the installer
 Deselect installing Glassfish AND Tomcat
  Accept the rest of the defaults
