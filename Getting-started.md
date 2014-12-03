@@ -46,7 +46,8 @@ If you are not familiar with git follow these steps in the [Sandbox](https://git
 
      d. Clone the repository that you just created in your Github account onto your desktop.  On your local machine your -fork will be known as the 'origin' repository.
 
-     e. Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
+     e. Setup your NetBeans workspace [see detailed explanation below](#netbeans) ## OR Setup your Eclipse workspace [see detailed explanation below] (#eclipse)
+
 
 This cloned repository is what you develop your new feature in.  Typically you will develop small fixes and features in the "develop" branch.  For more significant features or changes you should create a branch and name it something related to the feature following our [branching model] (http://nvie.com/posts/a-successful-git-branching-model/)
 
@@ -65,6 +66,81 @@ When your feature development is complete you push the changes from your local r
 (origin should be set to your github.com copy of the repository.  Or, use the Eclipse plugin tools "Team > Push..." (confirm that Push is configured to use your Gtihub.com repo)
 
 Once your changes have been pushed to the repository in your Github.com account, you can then issue a "pull request" to request that the changes be merged into the "upstream"/original repository
+
+## Detailed NetBeans setup<A name="netbeans">
+
+Using NetBeans for developing OE
+Before you start
+OpenElis currently uses tomcat 6.x and while new versions may work as well (or better) there may be some incompatibilities.  Feel free to try newer versions but you are on your own.
+If you using Windows Tomcat should not be installed as a service, NetBeans looks for the startup bat file which the service does not have.  Tomcat 6 can be downloaded from https://tomcat.apache.org/download-60.cgi
+It can be unzipped wherever on the file system you wish to have it run.
+The only changes needed are:
+1.	to add the correct postgres driver to the library.  Copy OpenElisDev\openelisglobal-core\installerTemplate\linux\bin\postgresql-jdbc3-8.2.jar
+To
+Tomcat6\lib\
+2.	To get the OpenElis code see https://github.com/openelisglobal/openelisglobal-core/wiki/Getting-started#openelisglobal-git-setup
+3.	Initialize DB -- TBD
+Installing
+Download Netbeans from https://netbeans.org/downloads/
+Select “Java EE” for the download
+When running the installer
+Deselect installing Glassfish AND Tomcat
+ Accept the rest of the defaults
+Importing project
+Start Netbeans
+Go to File->New project
+Select Java EE project
+Select “Java WEB” and then “Web application with existing sources”
+Next
+Location -> the directory where openelisgloabal-core was installed on your file system
+Accept defaults
+Next
+No server will be available because neither tomcat nor glassfish was installed.  However there is a button for configuring a new server.  Select “Apache Tomcat or TomEE”, give it a better name in the space provided at the bottom of the dialog.  At the next step of adding the new service you will be asked to find the base of the tomcat installation.  
+You will also be asked to provide a name and password for a manager role in for that instance of tomcat.  If there is an existing name and password use that or if you can make up a new name and password and NetBeans will add them to the tomcat users config file.  It will also drill a huge security hole into your installation.  It also adds an admin role to the name and password you just added.  To help reduce the risk change to the tomcat6\webapps\ directory and delete the “manager”, “ROOT” and “host-manager” application.  Also remove the corresponding xml files from tomcat6\conf\Catalina\localhost
+When you click finish on the install server dialog you will be ready to continue with adding the project 
+Next
+Accept default file locations
+Finish
+Launching App
+
+openelisglobal-core\app\WebContent\META-INF\context.xml
+Set context.xml to the following (note that you will need to make sure the database name and credentials match)
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~ The contents of this file are subject to the Mozilla Public License
+  ~ Version 1.1 (the "License"); you may not use this file except in
+  ~ compliance with the License. You may obtain a copy of the License at
+  ~ http://www.mozilla.org/MPL/
+  ~
+  ~ Software distributed under the License is distributed on an "AS IS"
+  ~ basis, WITHOUT WARRANTY OF ANY KIND, either express or implied. See the
+  ~ License for the specific language governing rights and limitations under
+  ~ the License.
+  ~
+  ~ The Original Code is OpenELIS code.
+  ~
+  ~ Copyright (C) ITECH, University of Washington, Seattle WA.  All Rights Reserved.
+  -->
+<Context path="/openelisglobal-core">
+  <Resource auth="Container" 
+            driverClassName="org.postgresql.Driver" 
+            maxActive="20" 
+            maxIdle="10" 
+            maxWait="-1" 
+            name="jdbc/LimsDS" 
+            password="clinlims" 
+            type="javax.sql.DataSource" 
+            url="jdbc:postgresql://localhost:5432/<name of database>" 
+            username="clinlims"/>
+</Context>
+
+Click on either run or debug button and you should be up and running.
+The url for the app will be http://localhost:8080/openelisglobal-core/
+
+Using NetBeans is beyond the scope of this document but we will briefly cover using git.
+Because the code was cloned from github NetBeans has already configured itself to use git and it knows the git origin.  To set the upstream repository the normal git tools can be used or you can use the ones within NetBeans.  
+When you are ready to commit code use the menu items under “Team” to commit it first to your local git repository and then push it to YOUR github account.  But before you do a commit remember to do a pull from the upstream repository so that you will be assured that your work will be able to be merged into the main repository.
+
 
 ## Detailed Eclipse setup (with EGit plugin installed)<A name="eclipse"> 
 
