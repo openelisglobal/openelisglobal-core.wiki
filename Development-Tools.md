@@ -14,7 +14,9 @@ Polarion Requirements from [Polarion](http://www.polarion.com/products/requireme
 
 [IntelliJ](http://www.jetbrains.com/idea/) -- Full featured and well integrated environment.  Makes you happy to come to work.
 
-[Eclipse](http://www.eclipse.org/) -- The standard for open source environmets.  Much of our documentation is based on Eclipse due to it widespread use.
+[NetBeans](https://netbeans.org/) -- If you are limited to using a free tool this is our recommendation.  Very well integrated with git, Tomcat, Postgresql, Jasper Reports and Hibernate.
+
+[Eclipse](http://www.eclipse.org/) -- The standard for open source IDE.  Much of our documentation is based on Eclipse due to it widespread use.
 
 ## UI modeling
 
