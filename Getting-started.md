@@ -56,8 +56,14 @@ Once your changes have been pushed to the repository in your Github.com account,
 
 ## Setting up the database
 
-## Setting up your IDE
-Which IDE you use is entirely up to you.  Among current developers we use IntelliJ, Eclipse and NetBeans.  The easiest way to start a never ending argument to claim which is the best.  Both Eclipse and NetBeans are free and of the two NetBeans is easier to set up so that is the one we recommend, however being able to work with the tool that you are most comfortable with outweighs our opinions.  We have instructions for setting up both NetBeans workspace ([see below](#netbeans)) and settingup Eclipse workspace ([see below] (#eclipse))
+OpenELIS is currently using Postgresql 8.4.  Which can be downloaded from http://www.enterprisedb.com/products-services-training/pgdownload.  The 8.4 version is at the bottom of the page.  
+
+OpenELIS does work with 9.3.5 (the current version as of this writing) however additional functionality has been added and if you use that functionality OpenELIS will break as soon as it is deployed. If you really want to use 9.3.5 and understand the risks then you can do it but definitely use the 8.4 documentation http://www.postgresql.org/docs/manuals/archive/
+ 
+Install Postgres and keep track of any passwords you use.
+
+Instructions for installing the initial database can be found here https://docs.google.com/document/d/1YlOxRS1zZftB9kE1VPoEs5wGMBMcNdWeGqIWcbcZrbQ/edit#heading=h.8mjisfk4r71r 
+
 
 ## Setting up Tomcat
 
@@ -73,6 +79,10 @@ The only change needed is:
     Copy OpenElisDev\openelisglobal-core\installerTemplate\linux\bin\postgresql-jdbc3-8.2.jar
     To
     Tomcat6\lib\
+
+## Setting up your IDE
+Which IDE you use is entirely up to you.  Among current developers we use IntelliJ, Eclipse and NetBeans.  The easiest way to start a never ending argument to claim which is the best.  Both Eclipse and NetBeans are free and of the two NetBeans is easier to set up so that is the one we recommend, however being able to work with the tool that you are most comfortable with outweighs our opinions.  We have instructions for setting up both NetBeans workspace ([see below](#netbeans)) and settingup Eclipse workspace ([see below] (#eclipse))
+
 
 ## NetBeans setup<A name="netbeans">
 
