@@ -160,7 +160,31 @@ Set context.xml to the following (note that you will need to make sure the datab
 * Click on either run or debug button and you should be up and running.
 * The url for the app will be http://localhost:8080/openelisglobal-core/
 
+Further notes (thanks to Ezekiel Chiteri)
+
+***Deploying from Netbeans to the local server:***
+
+Successfully setting up the tomcat server will enable automatic deployment when you select the project and click Deploy (of course after Building)
+I prefer turning off automatic deployment on save by right-clicking the project and selecting Properties. Select Compiling under Build and deselect Compile on Save check box
+
+***Adding Hibernate framework:***
+
+If you haven't added this already, right click the OpenElis project in Netbeans and select properties. 
+On the window, select Frameworks and click the Add button. Select the framework you want to add.
+
+***Configuring encoding:***
+ 
+To set default file encoding in NetBeans, go to NetBeans installation directory and edit "etc/netbeans.conf".
+Add the option "-J-Dfile.encoding=UTF-8" to "netbeans_default_options"
+
+Restart NetBeans and the default encoding should be UTF-8. Check this under "Help - About":
+
+***Including iReports on Netbeans***
+
+Follow this link https://www.packtpub.com/books/content/ireport-netbeans . The page also has instructions on setting up database on Netbean, i think it is resourceful, and more on using jasper reports within Netbeans _(N.B. we do not directly use the database as a data source for reports)_
+
 **Using NetBeans**
+
 Using NetBeans is beyond the scope of this document but we will briefly cover using git within the application.
 
 Because the code was cloned from github NetBeans has already configured itself to use git and it knows the git origin.  To set the upstream repository the normal git tools can be used or you can use the ones within NetBeans.  
@@ -240,8 +264,3 @@ Note: You will need to edit the "url" attribute to match your database.  In this
 Note: These directions assume that you have a tomcat server already configured within Eclipse.  Add OESandbox to your Tomcat server and build the project.  At this point everything should work.
 
 git://github.com/openelisglobal/openelisglobal-core.git
-
-
-IDE integration
-From openMRS https://wiki.openmrs.org/display/docs/Git+IDE+Integration
-Experimenting with git and github
