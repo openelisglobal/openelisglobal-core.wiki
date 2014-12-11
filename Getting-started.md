@@ -16,7 +16,7 @@ If you find errors or have insights to ease the pain please let us know.
 
 [Git tutorial](http://gitimmersion.com/)
 
-[Official GitHub teaching site] (http://teach.github.com)
+[Official GitHub teaching site] (https://help.github.com)
 
 [Git made my life a living nightmare, what should I do] (http://justinhileman.info/article/git-pretty/git-pretty.png)
 
