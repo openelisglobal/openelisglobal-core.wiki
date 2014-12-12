@@ -8,10 +8,6 @@ If you find errors or have insights to ease the pain please let us know.
 
 [Long version Git Book](http://git-scm.com/book)
 
-[Github Cheatsheet](https://docs.google.com/file/d/0B_nkvGpYalKAYjljYmEwYzUtM2I1Zi00OTk0LTgwMDMtYTQwMjZiOTQzMzFh/edit?usp=sharing)
-
-[Get, fetch and merge](Video Demo from OpenMRS folks:  http://www.youtube.com/watch?v=x5OJvil1HE8)
-
 [Branching strategy](http://nvie.com/posts/a-successful-git-branching-model/)
 
 [Git tutorial](http://gitimmersion.com/)
