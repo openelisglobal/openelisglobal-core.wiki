@@ -107,7 +107,7 @@ Steps:
     1. At this point the code for the analyzer should be able to build
 1. This previous step will only need to be done once **except if any dependent code in openelisglobal-core has changed"  The safest course would of course to repeat it every time you do a pull from the upstream repository
 1. There are two ways to use the resulting jar file from building the analyzer code
-    1. The simplest is to copy the jar file from dist directory to the build/web/plugin directory
+    1. The simplest is to copy the jar file from dist directory to the build/web/plugin directory every time you edit the plugin code
     1. This can be automated by editing the build.xml file of the analyzer
     1. Add
 
