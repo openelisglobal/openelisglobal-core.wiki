@@ -91,6 +91,7 @@ Steps:
 1. Fork https://github.com/openelisglobal/openelisglobal-plugins to your own github account
 1. Clone openelisglobal-plugins from your github account to your local machine
 1. Add the plugins at the level of the analyzer, not at the level of the project.  In other words: if you are working on the WeberAnalayzer then the location of the plugin-project should be openelisglobal-plugins\analyzers\weberAnalyzer.  **There will be one project per analyzer**
+1. If you are creating a new analyzer plugin add as a java application as a child of openelisglobal-plugins/analyzers directory
 1. The project for openelisglobal-core should be built.  Right click on the project and on the pop-up menu select "clean and build"
 1. Change to the output directory openelisglobal-core\app\build\web\WEB-INF\classes
 1. jar the classes "c:\Program Files\Java\jdk1.7.0_13\bin\jar.exe" cf oe.jar .\us\*  (note the path to your jdk may differ)
@@ -103,7 +104,21 @@ Steps:
     1. Select "Add JAR/Folders"
     1. Find the oe.jar file and add it
     1. Click OK
-    1. At this point the 
+    1. At this point the code for the analyzer should be able to build
+1. This previous step will only need to be done once **except if any dependent code in openelisglobal-core has changed"  The safest course would of course to repeat it every time you do a pull from the upstream repository
+1. There are two ways to use the resulting jar file from building the analyzer code
+    1. The simplest is to copy the jar file from dist directory to the build/web/plugin directory
+    1. This can be automated by editing the build.xml file of the analyzer
+    1. Add
+
+       ` <target name="-post-jar" >`   
+            `<copy file="dist/weberAnalayzer.jar" todir="../../../openelisglobal-core/app/build/web/plugin" />`   
+        `</target>`   
+        1. weberAnalyzer is the name of the analyzer project
+        1. ../../../openelisglobal-core/app/build/web/plugin is the path to the plugin directory of the deployed openelisglobal-core project from the analyzer build.xml file location 
+
+1. Redeploy openELIS or restart the Tomcat server.
+
 
 # Creating the plugin
 
