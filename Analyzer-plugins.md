@@ -82,6 +82,29 @@ Steps:
 
 The next time you do a complete build the analyzer jar file should be in the ...\openelisglobal-core\app\out\artifacts\app_war_exploded\plugin directory and it should be loaded into the application
 
+## Setting up for NetBeans
+
+It is assumed that openelisglobal-core is already a project in NetBeans.
+
+Steps:
+
+1. Fork https://github.com/openelisglobal/openelisglobal-plugins to your own github account
+1. Clone openelisglobal-plugins from your github account to your local machine
+1. Add the plugins at the level of the analyzer, not at the level of the project.  In other words: if you are working on the WeberAnalayzer then the location of the plugin-project should be openelisglobal-plugins\analyzers\weberAnalyzer.  **There will be one project per analyzer**
+1. The project for openelisglobal-core should be built.  Right click on the project and on the pop-up menu select "clean and build"
+1. Change to the output directory openelisglobal-core\app\build\web\WEB-INF\classes
+1. jar the classes "c:\Program Files\Java\jdk1.7.0_13\bin\jar.exe" cf oe.jar .\us\*  (note the path to your jdk may differ)
+1. copy the oe.jar file to the root of your plugin project or some well known place on your file system
+1. **DO NOT ADD THE JAR FILE TO THE REPOSITORY** 
+1. Add the oe.jar file to the library of the plugin directory
+    1. Right click the plugin project
+    1. Select "Properties" at the bottom of the pop-up
+    1. Select "Libraries" from the dialog
+    1. Select "Add JAR/Folders"
+    1. Find the oe.jar file and add it
+    1. Click OK
+    1. At this point the 
+
 # Creating the plugin
 
 ## configuration file
