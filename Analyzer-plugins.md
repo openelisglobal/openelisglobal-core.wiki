@@ -93,7 +93,7 @@ Steps:
 1. Add the plugins at the level of the analyzer, not at the level of the project.  In other words: if you are working on the WeberAnalayzer then the location of the plugin-project should be openelisglobal-plugins\analyzers\weberAnalyzer.  **There will be one project per analyzer**
 1. If you are creating a new analyzer plugin add as a java application as a child of openelisglobal-plugins/analyzers directory
 1. The project for openelisglobal-core should be built.  Right click on the project and on the pop-up menu select "clean and build"
-1. Change to the output directory openelisglobal-core\app\build\web\WEB-INF\classes
+1. Change to the output directory <project root>\build\web\WEB-INF\classes
 1. jar the classes `"c:\Program Files\Java\jdk1.7.0_13\bin\jar.exe" cf oe.jar .\us\*`  (note the path to your jdk may differ)
 1. copy the oe.jar file to the root of your plugin project or some well known place on your file system
 1. **DO NOT ADD THE JAR FILE TO THE REPOSITORY** 
