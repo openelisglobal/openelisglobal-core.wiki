@@ -22,6 +22,9 @@ If you no longer are using a particular analyzer and do not care if the work is 
 
 The plugins are in a separate repository from the core but the IDE is only tracking the core repository.  When you do a commit from within the IDE you are only committing what is in openelisglobal-core, not anything from openelisglobal-plugin.  To maintain that repository you will need to either work from the command line or use a tool such as [SourceTree](http://www.sourcetreeapp.com/).
 
+## For all IDE's
+The JDK that is being used to compile the plugin **MUST** be as old or older than the Java version under which tomcat is running.  i.e. If tomcat is using JRE 1.7 and the plugin was compiled with JDK 1.8 then bad things will happen
+
 ## Setting up for Eclipse
 
 Creation Steps
@@ -85,6 +88,12 @@ The next time you do a complete build the analyzer jar file should be in the ...
 ## Setting up for NetBeans
 
 It is assumed that openelisglobal-core is already a project in NetBeans.
+
+Setting the correct JDK:
+
+netbeans_jdkhome paramenter in netbeans.conf files needs to be modified to make the JDK default.
+
+e.g. netbeans_jdkhome="/usr/lib/jvm/java-1.7.0-openjdk-amd64"  (this is just an example, do not just copy and paste)
 
 Steps:
 
