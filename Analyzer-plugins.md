@@ -134,7 +134,9 @@ Steps:
 ## configuration file
 
 This file configures the plugin parts to be added to OpenElis
-Under src create a xml file.  Name it something meaningful
+Under src create a xml file.  Name it something meaningful.  
+
+Note: the < and > marks inside of a set of " " means that they need to be substituted with your own values.  i.e. \<description of Analyzer\>  needs to be replaced with the description of the analyzer
 
 Contents
 
@@ -144,14 +146,14 @@ Contents
     <analyzerImporter>
     <extension_point path="us.mn.state.health.lims.plugin.AnalyzerImporterPlugin" >
     	<extension path="<fully qualified path i.e. oe.plugin.analyzer.WeberAnalyzer>" />	
-    	<description value="<description of Analyzer" />
-    </extention_point>
+    	<description value="<description of Analyzer>" />
+    </extension_point>
     </analyzerImporter>
     <menu>
         <extension_point path="us.mn.state.health.lims.plugin.MenuPlugin" >
     	<extension path="<fully qualified path i.e. oe.plugin.analyzer.WeberMenu>" />	
     	<description value="Menu for Weber Analyzer" />
-    </extention_point>
+    </extension_point>
     </menu>
     <permission>
         <extension_point path="us.mn.state.health.lims.plugin.PermissionPlugin" >
