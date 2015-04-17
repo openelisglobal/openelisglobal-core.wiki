@@ -38,4 +38,13 @@ my $upLoadPassword = '';`
 'my $stagingDir2 = "Y:";`
 
 Troubleshooting:
+
 Perl and curl give good error messages so most problems in the script will be obvious.  However sometimes the server returns errors which are not as obvious.
+
+If you get an HTML response it is one of two things.
+
+1.  A response from Tomcat that it could not find the resources.  This is usually about three lines of HTML and buried in it is the missing resource message.  That indicates that the url is not correct
+    
+1. A response from openELIS than an exception has been thrown.  This is the HTML for the gray screen of death and is usually dozens of lines wrong.  This indicates that there was an error in the code and you should look for the stack trace in the console or in the logs
+
+Another common message is that the user name or password was not correct.  Revisit the section above about setting them correctly 
