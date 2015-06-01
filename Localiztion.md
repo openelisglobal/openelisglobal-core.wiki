@@ -1,24 +1,33 @@
-How do you add localization to values pulled from the database
+# Plain old localization
+
+The normal model of Java is used throughout OpenELIS.  The resource files are MessageRessources.properties, with the standard variations for each language.
+
+We have added some convenience methods in us.mn.state.health.lims.common.util.StringUtil.
+
+getMessageForKey(....) and getContextualMessageForKey(.....)
+
+These methods will return the correct string for the current locale.  getContextualMessageForKey was added to support the same label having different wording at different labs.  For instance one lab may call an accession number "Accession Number"  while a different lab may use the term "Lab. No."  They are two different names for the same concept.  This worked by post-pending the key with a lab specific identifier.  We are moving away from using contextual keys because they are not maintainable at any scale, but you will still see them in the code.
+
+#Localization of database values
+
 The problem being solved is that values from the database are often displayed to the user as a list and even though the language on the page changes, the language for the list doesn't. There are five steps to add the localization.
 
-Add a new column to the table for a MessageResource key
-Override getDefaultLocalizedName() in the java object mapped to the table
-Add the mapping to the hibernate mapping file
-Add the localized text to the MessageResource files.
-Methods should use getLocalizedName()
-Look at the table panel as an example.
+1. Add a new column to the table for a MessageResource key
+    
+    The recommended method is to use liquidbase files. But if you must:
+    
+    ALTER TABLE clinlims.panel ADD COLUMN display_key varchar(60);
+1. Override getDefaultLocalizedName() in the java object mapped to the table
 
-Table column
-The recommended method is to use liquidbase files. But if you must:
-ALTER TABLE clinlims.panel ADD COLUMN display_key varchar(60);
-Override getDefaultLocalizationName()
-The actual code for handling the localization is in BaseObject.java. However if the key in the table is null or not found in MessageResources then something has to be displayed to the user. Each derived class supporting database localization should override this method. If not then unknown will be displayed.
-Hibernate mapping files
-The following should be added to the hibernate mapping file
-<property name="nameKey" type="java.lang.String">
+    The actual code for handling the localization is in BaseObject.java. However if the key in the table is null or not found in MessageResources then something has to be displayed to the user. Each derived class supporting database localization should override this method. If not then unknown will be displayed.
+1. Add the mapping to the hibernate mapping file
+
+    The following should be added to the hibernate mapping file
+    
+        <property name="nameKey" type="java.lang.String">
             <column name="display_key" length="60" not-null="false" />
-</property>
-Add localized text to the resource file
-Just do it
-Code should call getLocalizedName()
-Obviously only code that knows that it is calling objects which support localization.
+        </property>
+1. Add the localized text to the MessageResource files.
+
+    Just do it
+1. Consuming code should use getLocalizedName()
