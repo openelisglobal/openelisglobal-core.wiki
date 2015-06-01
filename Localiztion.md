@@ -31,3 +31,13 @@ The problem being solved is that values from the database are often displayed to
 
     Just do it
 1. Consuming code should use getLocalizedName()
+
+#Localization of user editable values
+
+End users are able to edit meta data in the database.  
+
+For instance they can correct the spelling of panel names.  To support this feature we are storing the localized values in the database in a table called localization.  The record which is being localized will have a foreign key to this table.  Accesses to the correct record in the localization table will be handled by the object being localized.  For instance, the panel table has a column name_localization_id, the panel class has a member named getDefaultLocalizedName() which will get the correct value from the localization table.  Remember that getDefualtLocalizedName() is called by getLocalizedName() in the  base class.  
+
+There is also a LocalizationService class which given a localization object will get the correct value depending on the current locale.  
+
+Some other services also encapsulate the localization.  For instance TestService has a method called getUserLocalizedTestName(...)
