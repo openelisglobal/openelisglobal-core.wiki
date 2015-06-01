@@ -8,8 +8,11 @@ Reflex's are actions that are added to an order depending on the outcome of one 
 
 **Test_Reflex:** This table defines the conditions that will trigger a reflex test. The above mentioned test_analyte entry will be used. If more than one test needs to be considered to determine whether a reflex test is added, then the sibling_reflex field needs to be used. This references another test_reflex id which will also be checked. Note: a better solution would have been to use grouping numbers.  If you feel like taking on the conversion task please offer to do so.
 
-Reflex Rules
-Single new test from an existing test This is the easiest one, one test, one testreflex and one added test
-Single new test from two or more existing tests This case would be used if a reflex depends on the outcome of two or more existing tests. For each parent test add a testreflex and the testreflex's should be be made siblings. If there are only two test reflex's then they are mutual siblings. If there are more then two then the siblings should form a chain with the end of the chain pointing back to the first testreflex. Each testreflex should have the same added_test id
-Two new tests from two or more existing tests This is similar to the above case with the difference that the testreflex's would have added_test_id's which differer
-Two new tests from a single existing test This case is where the result of single test should create more than one child test. For each child test create a test reflex with the same conditions to trigger it but the add_test_id differ for each testreflex. Theses testreflex's should not be siblings
+##Reflex Rules
++ **Single new test from an existing test** This is the easiest one, one test, one testreflex and one added test
+
++ **Single new test from two or more existing tests** This case would be used if a reflex depends on the outcome of two or more existing tests. For each parent test add a testreflex and the testreflex's should be be made siblings. If there are only two test reflex's then they are mutual siblings. If there are more then two then the siblings should form a chain with the end of the chain pointing back to the first testreflex. Each testreflex should have the same added_test id
+
++ **Two new tests from two or more existing tests** This is similar to the above case with the difference that the testreflex's would have added_test_id's which differer
+
++ **Two new tests from a single existing test** This case is where the result of single test should create more than one child test. For each child test create a test reflex with the same conditions to trigger it but the add_test_id differ for each testreflex. Theses testreflex's should not be siblings
