@@ -60,7 +60,7 @@ Install Postgres and keep track of any passwords you use.
 
 Instructions for installing the initial database can be found [here](https://docs.google.com/document/d/1YlOxRS1zZftB9kE1VPoEs5wGMBMcNdWeGqIWcbcZrbQ/edit#heading=h.8mjisfk4r71r) 
 
-The schema and metadata have to be updated to the latest version.  The instructions for using liquibase are [here](https://code.google.com/p/openelisglobal/wiki/Liquibase?ts=1417651143&updated=Liquibase#Running_Liquibase)
+The schema and metadata have to be updated to the latest version.  The instructions for using liquibase are [here](https://github.com/openelisglobal/openelisglobal-core/wiki/Liquibase)
 
 
 ## Setting up Tomcat
