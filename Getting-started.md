@@ -56,9 +56,27 @@ OpenELIS is currently using Postgresql 8.4.  Which can be downloaded from http:/
 
 OpenELIS does work with 9.3.5 (the current version as of this writing) however additional functionality has been added and if you use that functionality OpenELIS will break as soon as it is deployed. If you really want to use 9.3.5 and understand the risks then you can do it but definitely use the 8.4 documentation http://www.postgresql.org/docs/manuals/archive/
  
-Install Postgres and keep track of any passwords you use.
+Download [from here](http://www.enterprisedb.com/products-services-training/pgdownload)
 
-Installing the database
+###Creating blank initial database
+
+####Collect information with install
+1. Installation directory
+1. User names
+1. Postgres user account password
+1. Root database name and password
+1. clinlims password 
+1. clinlimsSU password
+
+####Install Postgres
+Launch installer and accept all defaults.  The password for the user account should be recorded someplace safe.  
+
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/SUPassword.png)
+
+####Postgres tools
+There are several useful tools that will be installed with the database.  The most import one is pgAdminIII
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/StartpgAdmin.png)
+
 
 Instructions for installing the initial database can be found [here](https://docs.google.com/document/d/1YlOxRS1zZftB9kE1VPoEs5wGMBMcNdWeGqIWcbcZrbQ/edit#heading=h.8mjisfk4r71r) 
 
