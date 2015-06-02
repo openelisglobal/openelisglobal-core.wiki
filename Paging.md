@@ -65,28 +65,18 @@ The other part is the javaScript which does the post back to the server to get t
     }
 
 
-Action
-Encapsulation
-Future enhancements
-
-
-
-
-Client Side
-
-
-Action
+#Action
 The common pattern is that if the page is not present then assume that the request is not for a different page but has been made from the menu and the paging has to be set up. The test can be done with
 
-String newPage = request.getParameter("page");
-if (GenericValidator.isBlankOrNull(newPage)) {
-.........setup paging and get first page
-}else{
-.........update cache and get new page
-}
+    String newPage = request.getParameter("page");
+    if (GenericValidator.isBlankOrNull(newPage)) {
+         .........setup paging and get first page
+    }else{
+         .........update cache and get new page
+    }
 For the save action the pattern is
 
-String newPage = request.getParameter("page");
+    String newPage = request.getParameter("page");
 
 update cache with new page
 
@@ -95,11 +85,12 @@ get flattened results
 save flattened results to database
 
 Note that if an error is thrown during saving the paging cache is still valid.
-Encapsulation
-The mechanics of paging, such assigning the new page to the dyna form, getting the session from the request are a separate concern from the action and should be encapsulated in there own class. An example of this can be found in us.mn.state.health.lims.result.action.util.ResultsPaging
 
-Future enhancements
+#Encapsulation
+The mechanics of paging, such assigning the new page to the dyna form, getting the session from the request are a separate concern from the action and should be encapsulated in there own class. An example of this can be found in us.mn.state.health.lims.result.action.util.ResultsPaging
+#Future enhancements
+
 Future enhancements include
 
-Doing a better job in deciding if the cache is dirty and the save button should be enabled
-Change the display on the jsp to allow the user to jump from page to page rather than just going forward or back
++ Doing a better job in deciding if the cache is dirty and the save button should be enabled
++ Change the display on the jsp to allow the user to jump from page to page rather than just going forward or back
