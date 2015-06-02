@@ -129,6 +129,24 @@ To exit the shell
 
 `clinlims=>\q`
 
+###Installing Postgres Table Functions
+We use the tablefunc group of functions. In particular, the crosstab function. While these functions come with the installation, they are not preinstalled. They must be added to any database which wants to use them.
+
+On a Linux system, contributions including the tablefunc.sql are part of a separate package postgresql-contrib. They can be installed with:
+
+    >pg_config --sharedir
+    > cd /the/postgres/share/dir=
+    (if the pg_config command is not found, try something like: /usr/share/postgresql/8.4)
+    > sudo -u postgres psql -d cdielis < contrib/tablefunc.sql
+
+On Windows:
+
+    > pg_config --sharedir
+    > cd \the\postgres\share\dir\
+    (if the pg_config command is not found, try something like \my\tools\postgreSQL\8.4\share, or \Program Files\postgreSQL\8.4)
+    > psql -d cdielis -U postgres -W < contrib\tablefunc.sql
+
+_Note: cdielis in the above commands should be replaced with the name of the installed database_
 
 The schema and metadata have to be updated to the latest version.  The instructions for using liquibase are [here](https://github.com/openelisglobal/openelisglobal-core/wiki/Liquibase)
 
