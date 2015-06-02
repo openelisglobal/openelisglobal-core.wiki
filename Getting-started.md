@@ -75,10 +75,60 @@ Launch installer and accept all defaults.  The password for the user account sho
 
 ####Postgres tools
 There are several useful tools that will be installed with the database.  The most import one is pgAdminIII
+
 ![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/StartpgAdmin.png)
 
+Selecting pgAdminIII will bring up the following screen
 
-Instructions for installing the initial database can be found [here](https://docs.google.com/document/d/1YlOxRS1zZftB9kE1VPoEs5wGMBMcNdWeGqIWcbcZrbQ/edit#heading=h.8mjisfk4r71r) 
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/pgAdminStartScreen.png)
+
+To connect double click on the small red X.  You will be prompted for the password that you set up when you installed the application.  If you did not keep track of the password you will have to uninstall and reinstall the postgres.
+
+First add two new users to the system.
+
+Right click on “Login Roles(1)” in the lefthand panel add the following for the user clinlims.  Note that the account never expires and they have no role privileges.  The password can be whatever you would like but you should keep track of it for later use in configuring OpenELIS to communicate with DB  
+
+Note that this password should not be made public.  The other login role that should be added is for clinlimsSU.  This user should have Superuser role privileges.  The password should be different from the clinlims user and be kept safe. 
+
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/pgAdminNewRole.png)
+
+Add two new connections by clicking on the plug icon in the upper left corner.  Below is the connection for the clinlims.  You should make a similar one for clinlimsSU
+
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/pgAdminNewConnection.png)
+
+The end result will look similar to this
+
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/pgAdminNewConnectionResult.png)
+
+####Create empty database
+Open up the SU connection, you will be prompted for the clinlimsSU password
+
+Right click on “Databases” and select “new database”
+
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/newDatabase.png)
+
+Fill in the new database form
+
+![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/newDatabaseParams.png)
+
+Use psql to import the database with the configuration you want.  It is easiest to work in the directory with the backups so change to  ..\openelisglobal-core\installerTemplate\baseDatabases (this should have already been added locally to your machine).   
+
+Note which configuration you want to work with.  They differ by what is in the test catalog and which features are active.  If you are not sure then start with CI_IPCI.  On Linux the path to psql has been set but on windows you will need to specify the complete path i.e. 
+
+"c:\Program Files (x86)\PostgreSQL\8.4\bin\psql.exe" -h localhost -U clinlims clinlims
+
+You may need to give the password you used when you created the role of clinlims.
+
+Once in the psgl shell you can inport the database with:
+
+`clinlims=> \i CI_IPCIOpenElis.backup`
+
+You will see some warnings about privileges as the script finishes but those can be ignored. 
+
+To exit the shell
+
+`clinlims=>\q`
+
 
 The schema and metadata have to be updated to the latest version.  The instructions for using liquibase are [here](https://github.com/openelisglobal/openelisglobal-core/wiki/Liquibase)
 
