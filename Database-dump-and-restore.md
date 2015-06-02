@@ -30,7 +30,7 @@ If you just need to clean out an existing database (cdielis in this example) use
 
 The reason we are only dropping the schema and not the whole database is to save the step of recreating a new database
 
-##Restore Database
+###Restore Database
 
     pg_restore -h localhost-U [user name] -d [db_name of destination] [filename from previous step]
 
@@ -45,3 +45,11 @@ You will see the following warning
     WARNING:  no privileges were granted for "public" GRANT
 
 That is perfectly fine.  It is because of the use of the clinlims Schema/namespace rather than the public schema.
+
+##pgAdminIII
+
+###Database Dump
+
+###Preparing the target database to restore
+
+###Restore Database
