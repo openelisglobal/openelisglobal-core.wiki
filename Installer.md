@@ -26,44 +26,51 @@ It should also be run from the directory where the script lives
 
 Options for the running the script
 
-setup_OpenELIS.py <options>
-    This script must be run as sudo or else it will fail due to permission problems.
+    setup_OpenELIS.py <options>
+        This script must be run as sudo or else it will fail due to permission problems.
 
--install  - Installs OpenELIS.  Assumes that there is not a partial install
+    -install  - Installs OpenELIS.  Assumes that there is not a partial install
 
--installBackup - Installs just the backup.  Will overwrite any existing backup
+    -installBackup - Installs just the backup.  Will overwrite any existing backup
 
--installCrossTabs - Install just the crosstab functionality into Postgress to allow export to work
+    -installCrossTabs - Install just the crosstab functionality into Postgress to allow export to work
 
--update - Updates OpenElis.  Checks to insure that the instance being updated is the same as the installed
+    -update - Updates OpenElis.  Checks to insure that the instance being updated is the same as the installed
 
--uninstall - Removes OpenELIS from the system optionally including the database. Make sure you have the clinlims password written down someplace
+    -uninstall - Removes OpenELIS from the system optionally including the database. Make sure you have the clinlims password written down someplace
 
--version - The version number of this installer
+    -version - The version number of this installer
 
--help - This screen
+    -help - This screen
 
 Both the update and uninstall options will backup the application war file, the tomcat configuration file, database dump and any plugins to the rollback directory.  By example
 
 The application file for 12/10/2012 at 5:30:17 PM
-	.\rollback\2012_10_12-19_30_17\haitiOpenElis.war
+    
+    .\rollback\2012_10_12-19_30_17\haitiOpenElis.war
+
 The configuration file
-	.\rollback\2012_10_12-19_30_17\haitiOpenElis.xml
+
+    .\rollback\2012_10_12-19_30_17\haitiOpenElis.xml
+
 The database backup file
+
 	.\rollback\2012_10_12-19_30_17\openElis.backup
 
 When doing an update any plugins will be reinstalled
---------------------	
+
+***
+	
 Examples for running	
 
 install:
 
-sudo python ./setup_OpenELIS.py -install
+    sudo python ./setup_OpenELIS.py -install
 
 update:
 
-sudo python ./setup_OpenELIS.py -update
+    sudo python ./setup_OpenELIS.py -update
 
 un-install:
 
-sudo python ./setup_OpenELIS.py -uninstall
+    sudo python ./setup_OpenELIS.py -uninstall
