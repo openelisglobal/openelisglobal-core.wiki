@@ -7,7 +7,14 @@ The installer will not download and install the prerequisites, Tomcat and Postgr
 ##Use
 The installer comes as a compressed file so the first step is to uncompress it.
 
-Installing OpenELIS on Linux
+     gunzip KenyaOpenElis_5.1_Installer.tar.gz
+     tar xf KenyaOpenElis_5.1_Installer.tar
+
+This will create a directory ./KenyaOpenElis_5.1_Installer/linux/.....
+
+change to the linux directory.  There is a README_INSTALL file which looks very much like what is below
+
+###Installing OpenELIS on Linux
 
 The installer has to be run from a writable file system.  This means that running it from a CD will not work.  
 It should be copied to the local file system.
