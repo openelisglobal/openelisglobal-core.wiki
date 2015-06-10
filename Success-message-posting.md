@@ -41,3 +41,15 @@ To clear the message whenever the user starts to type add a call to showMessageS
 		showSuccessMessage(false); //refers to last save
 	    }
     }
+
+###If it doesn't seem to work
+Most of the pages already have the hooks built into to make this work but if it does not make sure that the javascript for displaying the message is on the generated page.  If you look at the source of the page on the client and does not have `showSuccessMessage( true )` then add the following (check to see if `$jq(document).ready(....)` exists)
+
+    $jq(document).ready(function(){
+        <%if( request.getAttribute(IActionConstants.FWD_SUCCESS) != null &&
+        ((Boolean)request.getAttribute(IActionConstants.FWD_SUCCESS)) ) { %>
+        if( typeof(showSuccessMessage) != 'undefined' ){
+            showSuccessMessage( true );
+        }
+        <% } %>
+    });
