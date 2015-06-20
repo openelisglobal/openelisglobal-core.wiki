@@ -171,11 +171,11 @@ This should be in the source in the package indicated in analyzerImporter sectio
 **For OpenELIS 5.2 or latter**
 
 ***
-To make the plugins more portable between sites we have added the capacity to do the mapping between the analyzer test name and the actual test in the installed test catalog.  To take advantage of the capacity the nameMapping below has to be used. 
+To make the plugins more portable between sites we have added the capacity to do the mapping between the analyzer test name and the actual test in the installed test catalog after the plugin is installed.  To take advantage of the capacity the nameMapping below has to be used. 
 
 The mapping can be done in the implementation for interrupting the analyzer file but then this workflow will not work.
 
-The workflow is fairly simple, if the test named in `new PluginAnalyzerService.TestMapping` can not be found in the test catalog then a mapping will still be created in the database but the test will be labeled "Configuration needed".  Before the first file is sent from the analyzer the correct mapping should be done in `admin->Analyzer test names`
+The workflow is fairly simple, if the test named in `new PluginAnalyzerService.TestMapping`  can not be found in the test catalog then a mapping will still be created in the database but the test will be labeled "Configuration needed".  Before the first file is sent from the analyzer the correct mapping should be done in `admin->Analyzer test names`
 ***
 
 
