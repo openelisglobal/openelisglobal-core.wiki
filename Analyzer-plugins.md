@@ -168,6 +168,18 @@ Contents
 This file adds the needed elements to the database and registers itself to create the runtime objects needed
 This should be in the source in the package indicated in analyzerImporter section in xml file
 
+**For OpenELIS 5.2 or latter**
+
+***
+To make the plugins more portable between sites we have added the capacity to do the mapping between the analyzer test name and the actual test in the installed test catalog.  To take advantage of the capacity the nameMapping below has to be used. 
+
+The mapping can be done in the implementation for interrupting the analyzer file but then this workflow will not work.
+
+The workflow is fairly simple, if the test named in `new PluginAnalyzerService.TestMapping` can not be found in the test catalog then a mapping will still be created in the database but the test will be labeled "Configuration needed".  Before the first file is sent from the analyzer the correct mapping should be done in `admin->Analyzer test names`
+***
+
+
+
     public class <Name>Analyzer implements AnalyzerImporterPlugin {
 
         public boolean connect(){
@@ -240,3 +252,4 @@ This should be in the source in the package indicated in menu section in xml fil
 ## Analyzer interpreter
 
 This file does the heavy lifting of parsing the results file and adding the tests to the database.  However because of the variety of the results files there is more variation than can be handled here.  There are some interpreters which were added before we changed to a plugin model and they can be seen in the us.mn.state.health.lims.analyzerimport.analyzerreaders package to get a sense of how they will work. 
+***
