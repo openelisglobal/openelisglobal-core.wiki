@@ -58,9 +58,9 @@ OpenELIS does work with 9.3.5 (the current version as of this writing) however a
  
 Download [from here](http://www.enterprisedb.com/products-services-training/pgdownload)
 
-###Creating blank initial database
+### Creating blank initial database
 
-####Collect information with install
+#### Collect information with install
 1. Installation directory
 1. User names
 1. Postgres user account password
@@ -68,12 +68,12 @@ Download [from here](http://www.enterprisedb.com/products-services-training/pgdo
 1. clinlims password 
 1. clinlimsSU password
 
-####Install Postgres
+#### Install Postgres
 Launch installer and accept all defaults.  The password for the user account should be recorded someplace safe.  
 
 ![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/SUPassword.png)
 
-####Postgres tools
+#### Postgres tools
 There are several useful tools that will be installed with the database.  The most import one is pgAdminIII
 
 ![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/StartpgAdmin.png)
@@ -100,7 +100,7 @@ The end result will look similar to this
 
 ![](https://github.com/openelisglobal/openelisglobal-core/blob/develop/wikiImages/DatabaseInstall/pgAdminNewConnectionResult.png)
 
-####Create empty database
+#### Create empty database
 Open up the SU connection, you will be prompted for the clinlimsSU password
 
 Right click on “Databases” and select “new database”
@@ -129,7 +129,9 @@ To exit the shell
 
 `clinlims=>\q`
 
-###Installing Postgres Table Functions
+### Installing Postgres Table Functions for Postgres 8.4
+**Not needed for Postgres 9.1 or latter**
+
 We use the tablefunc group of functions. In particular, the crosstab function. While these functions come with the installation, they are not preinstalled. They must be added to any database which wants to use them.
 
 On a Linux system, contributions including the tablefunc.sql are part of a separate package postgresql-contrib. They can be installed with:
