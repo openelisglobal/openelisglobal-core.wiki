@@ -4,7 +4,7 @@ Result reporting currently occurs between OpenELIS and iSantéPlus.
 Result reporting must be switched on and a sending address must be provided at ResultReportingConfiguration.do for the functionality to be activated.
 
 ## Workflow
-* Order request is received.
+* Order request is received. (http://localhost:8080/{OEcontext}/OrderRequest)
 * Order request id is entered into order entry page.
 * OE fetches info about order, requests any missing information be entered manually.
 * Order exists in regular order workflow.
