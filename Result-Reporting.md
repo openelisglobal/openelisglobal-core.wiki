@@ -12,8 +12,8 @@ Result reporting must be switched on and a sending address must be provided at R
 6. OpenELIS is now ready to send and receive orders (see workflow)
 
 ## Workflow
-* Order request is received. (http://localhost:8080/{OEcontext}/OrderRequest)
-* Order request id is entered into order entry page as referring order number. (http://localhost:8080/{OEcontext}/SamplePatientEntry.do)
+* Order request is received (http://localhost:8080/{OEcontext}/OrderRequest)
+* Order request id is entered into order entry page as referring order number (http://localhost:8080/{OEcontext}/SamplePatientEntry.do). This value can be found in Electronic Orders (http://localhost:8080/{OEcontext}/ElectronicOrders.do) 
 * OE fetches info about order, requests any missing information be entered manually.
 * Order exists in regular order workflow.
 * Updates to order trigger information to be sent back to requesting system at whatever address has been provided in "Result Reporting".
