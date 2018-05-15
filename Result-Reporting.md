@@ -3,12 +3,20 @@ Result reporting currently occurs between OpenELIS and iSantéPlus.
 
 Result reporting must be switched on and a sending address must be provided at ResultReportingConfiguration.do for the functionality to be activated.
 
+## Setup
+1. Navigate to http://localhost:8080/{OEcontext}/SampleEntryConfigMenu.do as an admin user
+2. Edit value "external orders" to be set to true
+3. Navigate to http://localhost:8080/{OEcontext}/ResultReportingConfiguration.do
+4. Under "Result Reporting" set value to enable, and provide the url where responses should be sent to (including http://)
+5. Save the new result reporting configuration
+6. OpenELIS is now ready to send and receive orders (see workflow)
+
 ## Workflow
 * Order request is received. (http://localhost:8080/{OEcontext}/OrderRequest)
-* Order request id is entered into order entry page.
+* Order request id is entered into order entry page as referring order number. (http://localhost:8080/{OEcontext}/SamplePatientEntry.do)
 * OE fetches info about order, requests any missing information be entered manually.
 * Order exists in regular order workflow.
-* Updates to order trigger information to be sent back to requesting system.
+* Updates to order trigger information to be sent back to requesting system at whatever address has been provided in "Result Reporting".
 
 ## Standards
 HL7 v2.5.1 in pipe mode is being used to communicate information both ways.
