@@ -1,22 +1,23 @@
 # Overview
-Result reporting currently occurs between OpenELIS and iSantéPlus.
+Result reporting currently occurs between OpenELIS and the iSantéPlus module for OpenMRS, we are developing a module with only the Lab interface for OpenMRS and this documentation will be updated with links when it's available for download.
 
 Result reporting must be switched on and a sending address must be provided at ResultReportingConfiguration.do for the functionality to be activated.
 
 ## Setup
-1. Navigate to http://localhost:8080/{OEcontext}/SampleEntryConfigMenu.do as an admin user
+1. Navigate to http://localhost:8080/OpenElis/SampleEntryConfigMenu.do as an admin user
 2. Edit value "external orders" to be set to true
-3. Navigate to http://localhost:8080/{OEcontext}/ResultReportingConfiguration.do
+3. Navigate to http://localhost:8080/OpenElis/ResultReportingConfiguration.do, this is also available under the admin menu when logged in as an administrator, under the heading "Result Reporting COnfiguration"
 4. Under "Result Reporting" set value to enable, and provide the url where responses should be sent to (including http://)
 5. Save the new result reporting configuration
 6. OpenELIS is now ready to send and receive orders (see workflow)
 
 ## Workflow
 * Order request is received (http://localhost:8080/{OEcontext}/OrderRequest)
-* Order request id is entered into order entry page as referring order number (http://localhost:8080/{OEcontext}/SamplePatientEntry.do). This value can be found in Electronic Orders (http://localhost:8080/{OEcontext}/ElectronicOrders.do) 
-* OE fetches info about order, requests any missing information be entered manually.
+* Order request id is entered into order entry page as referring order number (http://localhost:8080/OpenElis/SamplePatientEntry.do). This value can be found in Electronic Orders (http://localhost:8080/OpenElis/ElectronicOrders.do) 
+* OE fetches info about the order, requests any missing information be entered manually.
+* OE uses LOINC codes to match the test between the requesting system and the OpenELIS Test Catalog. 
 * Order exists in regular order workflow.
-* Updates to order trigger information to be sent back to requesting system at whatever address has been provided in "Result Reporting".
+* Updates to order trigger information to be sent back to the requesting system at whatever address has been provided in "Result Reporting".
 
 ## Standards
 HL7 v2.5.1 in pipe mode is being used to communicate information both ways.
